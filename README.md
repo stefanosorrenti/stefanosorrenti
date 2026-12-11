@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Stefano 👋
 
-<!--
-**stefanosorrenti/stefanosorrenti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Junior Full Stack Web Developer** based in Tuscany, Italy. What sets me apart? I love learning new things.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend:** HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Bootstrap, Vite  
+**Backend:** Node.js, Express, PHP, Laravel, FastAPI, REST APIs  
+**Database:** MySQL, PostgreSQL  
+**Tools:** Git, VS Code, Postman
+
+## 🚀 Projects
+
+- **Boolcomics**: an e-commerce site built as a team project with React, Node.js/Express and MySQL.
+- **Il mio taTU**: a platform dedicated to the world of tattoos, with an admin area for content management.
+- **Filo**: a management app for pedagogical practices to organize appointments, children and activities without paper or Excel files.
+
+## 💼 Open to Work
+
+I'm looking for a Junior Web Developer role: remote, or on-site near Fonteblanda (Grosseto).
+
+## 📫 Get in Touch
+
+[Portfolio](LINK) · [LinkedIn](LINK) · [Email](mailto:YOUR_EMAIL)
