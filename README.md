@@ -21,4 +21,4 @@ I'm looking for a Junior Web Developer role: remote, or on-site near Fonteblanda
 
 ## 📫 Get in Touch
 
-[Portfolio](LINK) · [LinkedIn](LINK) · [Email](mailto:YOUR_EMAIL)
+[LinkedIn](https://www.linkedin.com/in/stefano-sorrenti-7797b7413/) · [Email](mailto:stefanosorrenti01@gmail.com)
